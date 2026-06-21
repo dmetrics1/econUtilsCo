@@ -1,0 +1,10 @@
+# Generado a mano (equivale a lo que produce roxygen2 con devtools::document()).
+export(cuantil_ponderado)
+export(mediana_ponderada)
+export(media_ponderada)
+export(tasa_desempleo)
+export(tasa_ocupacion)
+export(tasa_global_participacion)
+export(td)
+export(to)
+export(tgp)
